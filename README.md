@@ -1,6 +1,6 @@
 ### Hi, I'm Salem
 
-I build agent tooling and Linux desktop widgets, mostly for [bb](https://github.com/get-bb/bb) and [Omarchy](https://omarchy.org). Before that I made iPhone games.
+I build agent tooling and Linux desktop tools, mostly for [bb](https://github.com/get-bb/bb) and [Omarchy](https://omarchy.org). Before that I made iPhone games.
 
 **Agent tooling**
 
@@ -8,8 +8,9 @@ I build agent tooling and Linux desktop widgets, mostly for [bb](https://github.
 - [Omaherd](https://github.com/salemsayed/omaherd): your coding agents in the Omarchy bar: which HerdR session needs you and what each one is doing, local and remote.
 - [Omarchy Sync for bb](https://github.com/salemsayed/bb-plugin-omarchy): bb follows the active Omarchy theme: palette, light and dark mode, terminal colors and code accents. In the bb plugin marketplace.
 
-**Desktop widgets**
+**Linux desktop**
 
+- [Omarchy Arabizi](https://github.com/salemsayed/omarchy-arabizi): type Egyptian Arabic with Latin letters and numbers in any Linux app, offline, with ranked suggestions and spellings you teach it. A Fcitx 5 input method built on [Laren](https://github.com/mmaher88/laren).
 - [OmaWarden](https://github.com/salemsayed/omawarden): Bitwarden in the Omarchy bar: instant search, timed clipboard copies, lock and sync.
 - [OmaPrayers](https://github.com/salemsayed/omaprayers): prayer times in Arabic or English, calculated offline, as a day strip or a timetable, with optional notifications.
 - [OmaOneDrive](https://github.com/salemsayed/omaonedrive): OneDrive service status, storage use and recent sync activity in the Omarchy bar.
@@ -19,7 +20,7 @@ I build agent tooling and Linux desktop widgets, mostly for [bb](https://github.
 
 **Upstream contributions**
 
-- [bb](https://github.com/get-bb/bb/pulls?q=is%3Apr+author%3Asalemsayed+is%3Amerged): the Linux desktop build, Account Pooler sign-ins for bb harness, a server switcher in the desktop and mobile sidebar, Linux notification and browser automation fixes, iPad Magic Keyboard and iOS touch fixes, a queue drawer that fits above the mobile keyboard, mobile notification taps that open in place, Android clipboard images, stranded-machine removal, a faster PWA boot, wake and thread opening, and plugin SDK Markdown that renders plugin code blocks and directives like a chat message, without layout jumps while plugins load.
+- [bb](https://github.com/get-bb/bb/pulls?q=is%3Apr+author%3Asalemsayed+is%3Amerged): the Linux desktop build, Account Pooler sign-ins and context clearing for bb harness, a server switcher in the desktop and mobile sidebar, Linux notification and browser automation fixes, iPad Magic Keyboard and iOS touch fixes, a queue drawer that fits above the mobile keyboard, mobile notification taps that open in place, Android clipboard images, stranded-machine removal, a faster PWA boot, wake and thread opening, and plugin SDK Markdown that renders plugin code blocks and directives like a chat message, without layout jumps while plugins load.
 - [Chuchu](https://github.com/jossephus/chuchu/pulls?q=is%3Apr+author%3Asalemsayed+is%3Amerged): Mosh session recovery, reliable SFTP, host-key verification, tmux sessions, terminal tabs, local shells and encrypted SSH backups for the Android SSH client.
 - [Rune](https://github.com/anomalyco/rune/pull/40): Linux apps follow the desktop's light or dark preference.
 - [Hokum](https://github.com/anomalyco/hokum/pulls?q=is%3Apr+author%3Asalemsayed+is%3Amerged): app icons found the way desktops find them, desktop text scaling, and a notification ID fix.
